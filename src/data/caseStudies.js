@@ -6,7 +6,7 @@ export const CASE_STUDIES = [
     subtitle: 'Luxury Artisanal Metal Decor & Divine Artifacts Mobile Platform',
     company: 'CREA Metal Decor',
     year: '2026',
-    role: 'Lead Product Designer — Brand Identity, Mobile UX/UI, Motion, Design System',
+    role: 'Lead UIUX Designer — Brand Identity, Mobile UX/UI, Motion, Design System',
     tags: ['Mobile UX', 'E-Commerce', 'Bespoke', 'Design System'],
     summary:
       'Crafted with Devotion, Delivered with Care. A luxury spiritual and artisanal metal decor mobile platform blending heritage craftsmanship with seamless modern commerce, deity discovery, and festival subscriptions.',

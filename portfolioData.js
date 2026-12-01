@@ -9,15 +9,15 @@
 
 export const portfolioData = {
   meta: {
-    title: "Yashwanth Prabhu | Product Designer & UI/UX Designer",
-    description: "Product Designer turning ideas into meaningful digital experiences. Based in Chennai, India.",
+    title: "Yashwanth Prabhu | UIUX Designer",
+    description: "UIUX Designer turning ideas into meaningful digital experiences. Based in Chennai, India.",
     favicon: "assets/images/yp-logo.jpg",
   },
 
   personal: {
     name: "Yashwanth Prabhu",
     shortName: "Yashwanth",
-    positioning: "Product Designer | UI/UX Designer",
+    positioning: "UIUX Designer",
     location: "Chennai, India",
     email: "syashwanthprabhu@gmail.com",
     resumeUrl: "https://drive.google.com/file/d/1N4NUlXQF50N-j3Axq2XTDPnS74gBBICJ/view?usp=sharing",
@@ -104,9 +104,9 @@ export const portfolioData = {
     heading: "A Bit About Me",
     portrait: "assets/images/yashwanth.jpg",
     bio: [
-      "Namaste! I'm Yashwanth Prabhu, a Product Designer with a Computer Science background. My journey started with an interest in creating visually appealing interfaces, but I soon discovered that good design goes beyond aesthetics.",
+      "I'm Yashwanth Prabhu, a UIUX Designer with a Computer Science background. My journey started with an interest in creating visually appealing interfaces, but I soon discovered that good design goes beyond aesthetics.",
       "I enjoy understanding user problems, exploring ideas, structuring experiences, and bringing them to life through thoughtful design. From mapping user journeys to refining the smallest details, I believe every design decision should have a purpose.",
-      "These days, I'm particularly interested in the intersection of product design, technology, and AI — exploring better ways to turn ideas into real products.",
+      "These days, I'm particularly interested in the intersection of product design, technology, and AI, exploring better ways to turn ideas into real products.",
     ],
     details: [
       { label: "Designation", value: "UIUX Designer" },
@@ -149,7 +149,7 @@ export const portfolioData = {
     timeline: [
       {
         company: "Fyrasoft",
-        role: "Product Designer",
+        role: "UIUX Designer",
         duration: "November 2025 – Present | Full-time",
         description: "Working across web and mobile products, shaping user experiences, creating design systems, and translating business requirements into intuitive digital products.",
         icon: "assets/images/fyrasoft-logo.png",
